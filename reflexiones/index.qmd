@@ -2,11 +2,7 @@
 title: "Reflexiones"
 listing:
   contents: "*.qmd"
-  sort: "date desc"
-  type: default
-  categories: false
-  sort-ui: false
-  filter-ui: false
+  sort: "orden"
+  template: ../_partials/lista-notion.ejs
+  fields: [title, orden]
 ---
-
-Ideas que me fueron cambiando la forma de pensar.

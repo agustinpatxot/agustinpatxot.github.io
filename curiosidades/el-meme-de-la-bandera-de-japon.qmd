@@ -1,11 +1,12 @@
 ---
 title: "El meme de la bandera de Japón"
+orden: 2
 date: 2026-11-29
 description: "Un meme matemático sobre normas $L^p$ que me hizo pensar un rato."
 draft: true
 ---
 
-Hace poco me encontré en Instagram con un meme matemático que me pareció espectacular. Al comienzo no lo entendí completamente: sabía por dónde podía venir la idea, pero para terminar de cerrarla tuve que ponerme a pensar un poco. En ese sentido fue divertido, porque fue básicamente como resolver un problema.
+Hace poco me encontré en Instagram con un meme matemático que me pareció espectacular. Al comienzo no lo entendí completamente —sabía por dónde podía venir la idea, pero para terminar de cerrarla tuve que ponerme a pensar un poco. En ese sentido fue divertido, porque fue básicamente como resolver un problema.
 
 El meme era el siguiente:
 
@@ -19,12 +20,48 @@ En matemática, una norma es una función que te permite medir distancias en tu 
 
 Veamos un ejemplo concreto y bastante intuitivo.
 
-<!-- Pendiente: ejemplo (norma euclídea). -->
+<!-- Pendiente: ejemplo. -->
 
-Ahora, lo que tiene de increíble la matemática es que vos podés definir el objeto que quieras. El ejemplo que vimos recién no es la única función que cumple con las propiedades de una norma. Podemos, por ejemplo, definir…
+Ahora, lo que tiene de increíble la matemática es que vos podés definir el objeto que quieras. El ejemplo que vimos recién no es la única función que cumple con las propiedades de una norma/métrica/distancia. Podemos, por ejemplo, definir…
 
 Existe una familia de normas, llamadas normas $L^p$. Estas se definen de la siguiente manera.
 
 <!-- Pendiente: definición de las normas L^p. -->
 
 Ya tenemos todo para entender nuestro meme, pero para hacerlo vas a tener que seguirme un toque más.
+
+### La bandera de Japón
+
+Esta es la bandera de Japón. Es básicamente un círculo rojo. Un círculo de radio $r$ es, básicamente, el conjunto de puntos que dista a una distancia $r$ del origen. Si tomamos al espacio plano $\mathbb{R}^2$ junto con la norma euclídea, la norma más intuitiva que tenemos para pensar en distancia entre puntos del plano, podemos notar que la fórmula para ubicar los puntos del círculo es la misma que la fórmula que define la distancia en la norma $L^2$!
+
+Ahora, ¿qué pasa si cambiamos la norma sobre nuestro espacio? ¿Qué figura forman aquellos puntos que cumplen con la definición que tenemos para un círculo?
+
+Pensá esta figura conmigo.
+
+Queremos encontrar, en el plano equipado con la norma $L^0$, el conjunto de puntos
+$$
+\left\{x\in \mathbb{R}^2:\ \|x\|=1\right\}.
+$$
+
+En norma $L^0$, esto se traduce en
+$$
+\|x\|=x^0+y^0=1.
+$$
+
+Ahora pensemos… ¿qué puntos del plano son capaces de satisfacer esta igualdad?
+
+Sabemos que todo número elevado a la 0 da 1. Por lo tanto, si queremos que esta igualdad se cumpla necesitamos que alguna de las dos coordenadas sea nula, pues si ninguna de las dos lo es, valga lo que valga, al elevarse a la 0 dará 1 y sumaremos $1+1=2$.
+
+¡Por lo tanto, tenemos dos conjuntos de puntos que pueden satisfacer esta igualdad! Aquellos que tienen coordenada $x$ igual a cero, y aquellos con coordenada $y=0$. Es decir, ¡son los ejes cartesianos! Y acá tenemos, finalmente, nuestra bandera de Japón en la norma $L^0$.
+
+**Bonus track:** ¿Y si tomamos la norma $L^1$? ¡Hacelo y contame!
+
+### Bonus track
+
+Para vos, que sos matemáticamente más sofisticado, te dejo un plus. La definición precisa de una norma es la siguiente.
+
+<!-- Pendiente: def de norma. -->
+
+Fijate que la definición es un tanto abstracta, ¿no? Es más, fijate que se define como un objeto (una función) que satisface determinadas propiedades. Armados con esto, podemos encontrar varias funciones diferentes que pueden calificar como una norma, dependiendo un poco del espacio donde querés trabajar. Te dejo algunas normas comunes que aparecen en distintos espacios relevantes para matemática y física. Tal vez algún día arme una nota con algo más. Por ahora, te dejo la página de Wikipedia para que chusmees.
+
+<!-- Pendiente: link a Wikipedia. Nota: «¿Y cuando la norma no alcanza? Seminorma.» -->

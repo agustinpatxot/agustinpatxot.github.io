@@ -1,14 +1,12 @@
 ---
 title: "Longitud de una circunferencia"
+orden: 1
 date: 2026-11-30
 description: "¿Siempre vale $\\ell = 2\\pi r$? Depende de dónde dibujes el círculo."
 draft: true
 ---
 
-Todos aprendimos, en algún momento, que la longitud de una circunferencia de radio $r$ es
-$$
-\ell = 2\pi r .
-$$
+Todos aprendimos, en algún momento, que la longitud de una circunferencia de radio $r$ es $l=2\pi r$.
 
 ¿Y si te dijera que esto no es siempre cierto? En realidad, esto es una consecuencia exclusivamente de haber estudiado geometría en un espacio plano, pero no todos los espacios son planos. ¿Qué pasa si dibujás un círculo en la superficie de una esfera?
 
@@ -18,6 +16,15 @@ Cuando tenemos un círculo dibujado sobre un espacio plano, el radio del círcul
 
 La definición es la misma en cualquier espacio; lo que cambia es la geometría que mide las distancias.
 
-## Tres mundos: la esfera, el plano y el espacio hiperbólico
+### Tres mundos: la esfera, el plano, y el espacio hiperbólico
 
-<!-- Pendiente: en Notion la sección seguía desde acá (puede que hubiera contenido en bloques desplegables que no se copió). -->
+<!-- Pendiente: completar. -->
+
+### Bolas geodésicas en dimensión $n$
+
+En una variedad Riemanniana $(M,g)$,
+$$
+\mathrm{Vol}(B_r(p))=\omega_n r^n\left(1-\frac{S(p)}{6(n+2)}r^2+O(r^3)\right)
+$$
+
+<!-- Pendiente: seguir desde acá. -->

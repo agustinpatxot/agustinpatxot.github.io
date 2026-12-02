@@ -1,5 +1,6 @@
 ---
 title: "La educación por sí misma"
+orden: 3
 date: 2026-11-28
 draft: true
 ---

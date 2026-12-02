@@ -1,24 +1,149 @@
 ---
 title: "El sistema inmune no necesita conocerte para reconocerte"
+orden: 3
 date: 2026-11-28
 description: "Cómo reconoce tu cuerpo un virus que nunca existió."
 draft: true
 ---
 
-## El problema imposible
+#### El problema imposible
 
 Supongamos que un virus fue diseñado en un laboratorio hace 3 años. Nunca existió en la naturaleza, ni fue visto por un ser humano jamás. No está en ningún libro de medicina, ni de biología. Sin embargo, si ese virus entra a tu cuerpo hoy, tu sistema inmune va a producir proteínas capaces de reconocerlo y destruirlo.
 
 ¿Cómo es esto posible? Si nunca lo vio, nunca lo aprendió.
 
-¿Cómo se explica un primer encuentro con un patógeno? ¿Cómo reconoce algo que nunca vio?
+¿Cómo se explica un primer encuentro con un patógeno?
 
-## Una analogía
+¿Cómo reconoce algo que nunca vio?
 
-Imaginate que tenés que diseñar una cerradura que abra cualquier llave que alguien pueda construir. Llaves que todavía no existen, con formas que nadie inventó aún. Parece imposible, pero existe una solución. En lugar de una cerradura, fabricás miles de millones de cerraduras distintas, con formas completamente aleatorias. Estadísticamente, cualquier llave nueva que aparezca va a encajar en alguna de ellas. Sin embargo, acá aparece un problema inmediato: los recursos son finitos.
+**Analogía**
+
+Imaginate que tenés que diseñar una cerradura que abra cualquier llave que alguien pueda construir. Llaves que todavía no existen, con formas que nadie ha inventado aún. Parece imposible, pero existe una solución. En lugar de una cerradura, fabricás miles de millones de cerraduras distintas, con formas completamente aleatorias. Estadísticamente, cualquier llave nueva que aparezca encajará en alguna de ellas. Sin embargo, acá aparece un problema inmediato: los recursos son finitos.
 
 La idea es desarrollar la mayor cantidad de cerraduras posibles, utilizando una cantidad finita de recursos. Esto es lo que hace el sistema inmune, y ahora veremos cómo.
 
-## Los detectores aleatorios
+#### Los detectores aleatorios
 
-<!-- Pendiente: seguir desde acá. -->
+Tu cuerpo produce células llamadas **linfocitos**. Y cada linfocito tiene en su superficie una especie de "sensor molecular", llamado receptor antigénico: es una proteína con una forma muy específica, diseñada para reconocer una única cosa.
+
+Hay millones de linfocitos, y cada uno tiene un sensor de forma distinta. Juntos cubren un espacio enorme de posibles formas moleculares.
+
+De nuevo: cada linfocito fabrica una única versión específica de receptor. El cuerpo tiene millones de células distintas, cada una especializada en detectar un antígeno diferente.
+
+La pregunta es, entonces, ¿cómo se generan todos estos sensores diferentes?
+
+Aquí viene la parte que a mí me parece impresionante.
+El genoma humano —el manual de instrucciones de tu cuerpo— no contiene instrucciones para cada sensor posible. Sería imposible: hay más posibles moléculas extrañas que átomos en el universo observable.
+
+En el ADN de cada linfocito hay tres cajones de piezas.
+
+- El primer cajón tiene unas **40 piezas** distintas —los segmentos V.
+- El segundo cajón tiene unas **25 piezas** distintas —los segmentos D.
+- El tercer cajón tiene unas **6 piezas** distintas —los segmentos J.
+
+Cuando un linfocito se está formando, elige al azar una pieza de cada cajón y las ensambla para construir su detector. Solo con esto:
+
+$$
+40\times 25\times 6=6.000 \text{ combinaciones posibles}
+$$
+
+Bastante, pero no impresionante todavía.
+
+Ahora, el detector no está hecho de una sola mitad —está hecho de **dos mitades independientes** que se combinan, cada una con su propio proceso aleatorio. La primera mitad da unas 6.000 combinaciones; la segunda, unas 200 más. Y la forma final del detector depende de cómo encajan las dos mitades.
+
+$$
+6.000\times 200=1.200.000 \text{ combinaciones}
+$$
+
+Ya vamos por más de un millón. Pero todavía no llegamos a lo realmente extraordinario.
+
+Cuando las tres piezas de cada mitad se ensamblan, hay una enzima —los biólogos la llaman TdT— que hace algo que no tiene paralelo en ningún otro proceso biológico.
+
+En el punto exacto de unión entre las piezas —justo ahí, en la región que va a determinar la forma final del detector— esta enzima **escribe letras de código genético completamente al azar**. No copia nada. No sigue ningún molde. No tiene instrucciones de qué escribir. Simplemente agrega letras aleatorias, hasta 20 en cada unión.
+
+Vale la pena detenerse en esto, porque es conceptualmente raro.
+
+Todo el resto del ADN es copiado, heredado, conservado con sumo cuidado. La evolución cuida el genoma con mecanismos de corrección de errores extraordinariamente precisos —una letra mal copiada puede causar cáncer. Y sin embargo, aquí, en este punto específico, hay una enzima cuyo único trabajo es **introducir ruido puro e irreproducible**.
+
+Esto es lo que el Janeway llama **diversidad de unión** —y es la fuente más poderosa de variación en todo el sistema.
+
+El código genético tiene 4 letras posibles. Si la enzima escribe 10 letras aleatorias en una unión, hay $4^{10} \approx 1.000.000$ de secuencias posibles solo en ese punto. Y hay **dos uniones por cada mitad** del detector.
+
+Combinando la elección aleatoria de piezas con la escritura aleatoria en las uniones, el número total de detectores posibles que puede generar el sistema es:
+
+$$
+\sim 10^{18}
+$$
+
+Un uno seguido de dieciocho ceros.
+
+Y hay algo más —un detalle que me parece especialmente bonito. Además de agregar letras, el proceso de ensamblaje también puede **borrar** algunas letras en las uniones, por la acción de otras enzimas. Así que el resultado final de cada unión depende de cuántas letras se agregaron, cuántas se borraron, y qué letras al azar fueron esas. El Janeway describe esto como una combinación de adiciones y deleciones que hacen que cada unión sea prácticamente única.
+
+El resultado es que la región central del detector —la parte que realmente toca al antígeno, llamada CDR3— es **diferente en cada linfocito**, como una huella dactilar molecular.
+
+$10^{18}$ es difícil de visualizar. Algunas comparaciones:
+
+- El número de segundos desde el Big Bang: $\sim 4\times 10^{17}$
+- El número de granos de arena en todas las playas del mundo: $\sim 10^{18}$
+
+Tu sistema inmune puede generar **tantos detectores distintos como granos de arena hay en todas las playas del planeta**.
+
+Y notá algo crucial: **ninguno de estos detectores fue diseñado para reconocer nada en particular**. El proceso es completamente ciego al antígeno. Ocurre antes de que el linfocito encuentre ningún patógeno, en la médula ósea o en el timo, en un ambiente completamente estéril. La enzima que escribe letras al azar no sabe qué virus va a aparecer el año que viene.
+
+Un linfocito individual tiene una chance ínfima de reconocer un patógeno dado. Pero el cuerpo no tiene un linfocito —tiene **cientos de millones**, cada uno con un detector diferente, todos patrullando en paralelo. La probabilidad de que ninguno reconozca una molécula nueva es astronómicamente pequeña.
+
+### Pero hay un problema enorme
+
+Si los detectores se generan completamente al azar, algunos inevitablemente van a reconocer **tus propias proteínas**. Y eso sería catastrófico.
+
+Además: los virus se esconden *dentro* de tus células. Desde afuera, una célula infectada parece normal. ¿Cómo la detectás?
+
+Y una vez que detectás algo, ¿cómo organizás la respuesta? ¿Cómo sabés cuántos linfocitos mandar, de qué tipo, durante cuánto tiempo?
+
+Estos tres problemas tienen soluciones igual de elegantes. Los dejamos como preguntas abiertas.
+
+**Diapositiva A — El problema del espejo**
+
+> *Problema:* Los detectores son aleatorios. Algunos reconocen proteínas propias. ¿Cómo evita el cuerpo atacarse a sí mismo?
+>
+> *Solución en una línea:* Hay un órgano —el timo— donde cada linfocito pasa un examen antes de ser liberado. Los que reaccionan contra proteínas propias son eliminados. El 97% de los linfocitos que entran al timo no salen.
+
+---
+
+**Diapositiva B — El problema de la célula infectada**
+
+> *Problema:* Los virus se replican dentro de las células. Desde afuera, la célula parece normal. ¿Cómo sabe el sistema inmune que está infectada?
+>
+> *Solución en una línea:* Todas las células exhiben en su superficie fragmentos de las proteínas que producen internamente —como una ventana obligatoria. Si la célula fabrica proteínas virales, esos fragmentos aparecen en la ventana y activan la alarma.
+>
+> Los virus no andan dando vueltas libremente. Entran a tus células y se esconden adentro. Usan la maquinaria de tus propias células para reproducirse. Desde afuera, la célula parece normal.
+>
+> ¿Cómo sabe el sistema inmune que esa célula está infectada?
+>
+> La respuesta es que **todas tus células tienen una especie de sistema de reporte obligatorio**.
+>
+> Constantemente, dentro de cada célula, hay máquinas moleculares llamadas **proteasomas** que trituran proteínas viejas o dañadas —es el sistema de reciclaje celular. Los fragmentos resultantes son transportados a la superficie de la célula y exhibidos en unas moléculas especiales llamadas **MHC**.
+>
+> > "Imaginen que cada célula de tu cuerpo es como un país con una ley de transparencia radical: está obligada a poner en su ventana una muestra de todo lo que está produciendo adentro. Proteínas normales → fragmentos normales en la ventana → el sistema inmune pasa, mira, y sigue de largo. Pero si la célula está produciendo proteínas virales —porque está infectada— entonces en la ventana van a aparecer fragmentos de esas proteínas virales. Y eso activa la alarma."
+>
+> Los linfocitos T patrullan constantemente, inspeccionando estas "ventanas" en las células del cuerpo. Cuando detectan algo extraño, matan la célula infectada antes de que produzca más virus.
+>
+> Este mismo mecanismo detecta células cancerosas: los tumores producen proteínas mutadas, versiones ligeramente alteradas de proteínas normales. Esas versiones alteradas aparecen en la ventana y pueden ser reconocidas como extrañas.
+
+---
+
+**Diapositiva C — El problema de la respuesta coordinada**
+
+> *Problema:* Detectar no es suficiente. Hace falta organizar miles de células para combatir el patógeno, y luego recordarlo durante décadas. ¿Cómo se coordina sin un centro de control?
+>
+> *Solución en una línea:* Cuando un linfocito encuentra su antígeno, empieza a dividirse a velocidad masiva. Una célula se convierte en miles de copias idénticas en días —selección darwiniana en escala de horas. Algunas de esas copias persisten como memoria por décadas.
+>
+> Cuando un linfocito encuentra su antígeno —cuando su antena encaja con la molécula extraña— ocurre algo simple y poderoso: **la célula empieza a reproducirse a velocidad masiva**.
+>
+> Una célula se convierte en dos, dos en cuatro, cuatro en dieciséis... En días, hay miles de copias idénticas de ese mismo linfocito, todas especializadas en reconocer exactamente ese patógeno. El cuerpo concentra recursos precisamente donde los necesita.
+>
+> Y hay más: durante ese proceso de multiplicación, ocurren pequeñas mutaciones en la antena. Las células con mutaciones que mejoran el reconocimiento sobreviven mejor. Las que empeoran, mueren.
+>
+> > "Es evolución darwiniana, pero en días en lugar de millones de años. El sistema inmune literalmente hace evolucionar sus propios detectores en tiempo real, durante la infección."
+>
+> Al final de la infección, la mayoría de esos linfocitos muere —ya no hacen falta. Pero algunos persisten durante años o décadas como **células de memoria**. Por eso la segunda vez que encontrás el mismo patógeno, la respuesta es mucho más rápida. Por eso funcionan las vacunas: provocan la primera respuesta sin la infección real, y dejan la memoria.

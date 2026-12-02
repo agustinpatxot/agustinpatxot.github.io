@@ -1,60 +1,185 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap');
+// Estética de Notion: sans del sistema, texto gris oscuro, fondo blanco, columna de ~710px.
+$font-family-sans-serif: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+$font-family-base: $font-family-sans-serif;
+$headings-font-family: $font-family-sans-serif;
+$font-size-root: 16px;
+$line-height-base: 1.5;
 
-$font-family-base: "Source Serif 4", Georgia, serif;
-$headings-font-family: "Inter", system-ui, sans-serif;
-$font-size-root: 18px;
-$line-height-base: 1.65;
-
-$body-bg: #fbfaf7;
-$body-color: #24221e;
-$link-color: #9a4a1c;
-$navbar-bg: #fbfaf7;
-$navbar-fg: #24221e;
-$navbar-hl: #9a4a1c;
-$footer-bg: #fbfaf7;
+$body-bg: #ffffff;
+$body-color: rgb(55, 53, 47);
+$link-color: rgb(55, 53, 47);
+$headings-color: rgb(55, 53, 47);
+$navbar-bg: #ffffff;
+$navbar-fg: rgba(55, 53, 47, 0.75);
+$navbar-hl: rgb(55, 53, 47);
+$footer-bg: #ffffff;
 
 /*-- scss:rules --*/
-.navbar {
-  font-family: $headings-font-family;
-  border-bottom: 1px solid #e8e4dc;
+$gris: rgba(55, 53, 47, 0.65);
+$linea: rgba(55, 53, 47, 0.16);
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: auto;
 }
 
+// Columna de lectura del ancho de Notion
+main.content, #title-block-header {
+  max-width: 708px;
+}
+
+// Barra superior discreta, como la de una página de Notion
+.navbar {
+  font-size: 14px;
+  border-bottom: none;
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
+}
 .navbar-title {
-  font-weight: 600;
+  font-weight: 500;
+  font-size: 14px;
+}
+.navbar .nav-link {
+  padding: 0.25rem 0.5rem !important;
+  border-radius: 4px;
+}
+.navbar .nav-link:hover {
+  background: rgba(55, 53, 47, 0.08);
+}
+
+// Portada a todo el ancho
+.notion-cover {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  height: 30vh;
+  min-height: 180px;
+  max-height: 280px;
+  background-size: cover;
+  background-position: center 62%;
+  margin-top: -1rem;
+  margin-bottom: 2rem;
+}
+
+// Título grande y bold
+#title-block-header {
+  margin-top: 3rem;
+  margin-bottom: 1.2rem;
+}
+.notion-cover + #title-block-header {
+  margin-top: 0;
+}
+h1.title {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
   letter-spacing: -0.01em;
 }
 
-h1, h2, h3, h4 {
+h2 {
+  font-size: 1.5em;
   font-weight: 600;
-  letter-spacing: -0.015em;
+  margin-top: 2rem;
+  margin-bottom: 0.4rem;
+  border-bottom: none;
+  padding-bottom: 0;
 }
-
-h1.title {
-  font-size: 2.2rem;
-}
-
-.listing-date, .listing-reading-time, .quarto-title-meta {
-  font-family: $headings-font-family;
-  font-size: 0.85rem;
-  color: #7a756b;
-}
-
-.quarto-post .listing-title {
-  font-family: $headings-font-family;
+h3 {
+  font-size: 1.25em;
   font-weight: 600;
+  margin-top: 1.6rem;
+  margin-bottom: 0.3rem;
+}
+h4 {
+  font-size: 1.05em;
+  font-weight: 600;
+  margin-top: 1.4rem;
+}
+
+p {
+  margin-bottom: 0.6rem;
+}
+
+// Enlaces en el texto: subrayado finito, como en Notion
+main a:not(.notion-page-link):not(.nav-link) {
+  text-decoration: underline;
+  text-decoration-color: rgba(55, 53, 47, 0.4);
+  text-underline-offset: 2px;
+}
+main a:not(.notion-page-link):not(.nav-link):hover {
+  text-decoration-color: rgb(55, 53, 47);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid $linea;
+  opacity: 1;
+  margin: 1.2rem 0;
+}
+
+blockquote {
+  border-left: 3px solid currentColor;
+  padding-left: 0.9em;
+  margin: 0.8rem 0;
+  color: inherit;
+  font-size: 1em;
+}
+
+// Enlace a página, estilo Notion: ícono + título con línea finita
+.notion-links {
+  margin: 0.2rem 0 0.6rem;
+}
+.notion-page-link {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.3rem;
+  margin-left: -0.3rem;
+  border-radius: 4px;
+  text-decoration: none;
+  color: rgb(55, 53, 47);
+  font-weight: 500;
+}
+.notion-page-link:hover {
+  background: rgba(55, 53, 47, 0.08);
+}
+.notion-page-link .icono {
+  font-size: 1.05em;
+  width: 1.3em;
+  text-align: center;
+}
+.notion-page-link .texto {
+  border-bottom: 1px solid rgba(55, 53, 47, 0.16);
+  line-height: 1.3;
+}
+
+// Foto con epígrafe gris
+.figure-caption, figcaption {
+  color: $gris;
+  font-size: 14px;
+  margin-top: 0.3rem;
+}
+
+// Columnas (Sobre mí); en celular se apilan
+.columns {
+  gap: 2.5rem;
+}
+@media (max-width: 640px) {
+  .columns {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .columns > .column {
+    width: 100% !important;
+  }
 }
 
 .nav-footer {
-  font-family: $headings-font-family;
-  font-size: 0.85rem;
-  color: #7a756b;
+  font-size: 13px;
+  color: $gris;
 }
 
-.recomendacion {
-  margin-bottom: 1.4rem;
-}
-
-.recomendacion .autor {
-  color: #7a756b;
+// Bloque «en construcción»
+.en-construccion {
+  color: $gris;
 }

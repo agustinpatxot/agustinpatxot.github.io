@@ -3,6 +3,8 @@ project:
   output-dir: _site
   render:
     - "**/*.qmd"
+  resources:
+    - img/
 
 website:
   title: "Notas al margen"
@@ -12,24 +14,28 @@ website:
   draft-mode: gone
   navbar:
     left:
-      - href: index.qmd
-        text: Inicio
       - href: sobre-mi.qmd
         text: Sobre mí
       - href: reflexiones/index.qmd
         text: Reflexiones
+      - text: Recomendaciones
+        menu:
+          - href: lecturas.qmd
+            text: Lecturas recomendadas
+          - href: podcasts.qmd
+            text: Podcasts recomendados
       - href: curiosidades/index.qmd
         text: Curiosidades
-      - href: recomendaciones.qmd
-        text: Recomendaciones
   page-footer:
-    center: "Agustín Patxot · Hecho con [Quarto](https://quarto.org)"
+    center: "Agustín Patxot"
 
 lang: es
 
 format:
   html:
-    theme: [litera, estilo.scss]
+    theme: [default, estilo.scss]
+    template-partials:
+      - _partials/title-block.html
     html-math-method: katex
     smooth-scroll: true
     toc: false

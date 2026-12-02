@@ -1,22 +1,43 @@
 ---
 title: "Notas al margen"
-listing:
-  contents:
-    - reflexiones
-    - curiosidades
-  exclude:
-    filename: "index.qmd"
-  sort: "date desc"
-  type: default
-  max-items: 6
-  categories: false
-  sort-ui: false
-  filter-ui: false
-  feed: true
+cover: /img/portada-la-gran-ola.jpg
 ---
 
 ¡Bienvenido/a! La idea de esta página es compartir ideas, reflexiones y notas de distintos temas que me parecen interesantes, y que fueron transformando mi forma de pensar a lo largo del tiempo.
 
-Si querés saber quién escribe, pasá por [Sobre mí](sobre-mi.qmd). También dejo algunas [recomendaciones](recomendaciones.qmd) de libros y podcasts.
+[…En construcción…]{.en-construccion}
 
-## Lo último
+Este sitio está en construcción, y probablemente me lleve un buen tiempo organizarlo. Mientras tanto, vas a encontrarte con una página un tanto caótica, con introducciones e ideas sin terminar, que me sirven más que nada a mí para ir organizando, a grandes rasgos, lo que quiero escribir.
+
+[…En construcción…]{.en-construccion}
+
+---
+
+## Sobre mí
+
+::: {.notion-links}
+[[📄]{.icono}[Sobre mí]{.texto}](sobre-mi.qmd){.notion-page-link}
+:::
+
+---
+
+## 💭 Reflexiones
+
+::: {.notion-links}
+[[📄]{.icono}[Reflexiones]{.texto}](reflexiones/index.qmd){.notion-page-link}
+:::
+
+---
+
+## Recomendaciones
+
+::: {.notion-links}
+[[📄]{.icono}[Lecturas recomendadas]{.texto}](lecturas.qmd){.notion-page-link}
+[[📄]{.icono}[Podcasts recomendados]{.texto}](podcasts.qmd){.notion-page-link}
+:::
+
+## Curiosidades
+
+::: {.notion-links}
+[[📄]{.icono}[Curiosidades]{.texto}](curiosidades/index.qmd){.notion-page-link}
+:::

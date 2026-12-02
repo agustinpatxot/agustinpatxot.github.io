@@ -1,0 +1,10 @@
+---
+title: "Lecturas recomendadas"
+cover: /img/portada-lecturas.jpg
+---
+
+::: {.notion-links}
+[[📄]{.icono}[The Rise of Scientific Philosophy, by Hans Reichenbach]{.texto}]{.notion-page-link}
+:::
+
+<!-- Pendiente: en Notion la página del libro estaba vacía. Cuando escribas la reseña, va en lecturas/ y se enlaza desde acá. -->

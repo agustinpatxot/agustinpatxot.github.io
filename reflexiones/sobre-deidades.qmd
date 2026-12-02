@@ -1,5 +1,6 @@
 ---
 title: "Sobre deidades"
+orden: 5
 date: 2026-12-01
 description: "Por qué no entiendo la creencia en dioses, y por qué igual me gusta hablar del tema."
 ---

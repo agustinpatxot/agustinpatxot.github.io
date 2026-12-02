@@ -1,0 +1,9 @@
+---
+title: "Mi Tesis de Licenciatura"
+---
+
+## Entrelazamiento y teoría modular de Tomita–Takesaki
+
+Dirigida por David Blanco. Defendida en noviembre de 2026.
+
+<!-- Pendiente: contar en dos o tres párrafos de qué trata, para alguien que no es físico. -->

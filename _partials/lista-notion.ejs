@@ -1,0 +1,5 @@
+<div class="notion-links">
+<% for (const item of items) { %>
+<a class="notion-page-link" href="<%- item.path %>" <%= metadataAttrs(item) %>><span class="icono">📄</span><span class="texto"><%= item.title %></span></a>
+<% } %>
+</div>
