@@ -23,3 +23,5 @@ Sitio estático hecho con Quarto (`quarto` 1.10, ya instalado). Reemplaza el bor
 
 - Vista previa con borradores: `quarto preview --profile borrador --port 4321 --no-browser` (configurado en `.claude/launch.json`; el perfil está en `_quarto-borrador.yml`).
 - Construir: `quarto render` (sale en `_site/`, que no se versiona).
+- Publicar: push a `main` del repo `agustinpatxot/agustinpatxot.github.io` (público). La Action `.github/workflows/publicar.yml` construye y publica en https://agustinpatxot.github.io en un par de minutos. Ojo: el repo es público, así que los borradores se leen en el código aunque no salgan en la página.
+- La historia previa del repo (commits de dic 2025) es un intento anterior con Jekyll; quedó reemplazado.
