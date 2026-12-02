@@ -1,0 +1,23 @@
+---
+title: "Longitud de una circunferencia"
+date: 2026-11-30
+description: "¿Siempre vale $\\ell = 2\\pi r$? Depende de dónde dibujes el círculo."
+draft: true
+---
+
+Todos aprendimos, en algún momento, que la longitud de una circunferencia de radio $r$ es
+$$
+\ell = 2\pi r .
+$$
+
+¿Y si te dijera que esto no es siempre cierto? En realidad, esto es una consecuencia exclusivamente de haber estudiado geometría en un espacio plano, pero no todos los espacios son planos. ¿Qué pasa si dibujás un círculo en la superficie de una esfera?
+
+Cuando el espacio es curvo, las circunferencias (y bolas geodésicas) crecen distinto, y esta desviación codifica información clave sobre la curvatura del espacio.
+
+Cuando tenemos un círculo dibujado sobre un espacio plano, el radio del círculo es una línea recta que va desde el centro hacia el borde. Sin embargo, en espacios más generales, el radio no es más una línea recta. Una circunferencia en un espacio curvo es el conjunto de puntos a distancia geodésica fija $r$ de un centro.
+
+La definición es la misma en cualquier espacio; lo que cambia es la geometría que mide las distancias.
+
+## Tres mundos: la esfera, el plano y el espacio hiperbólico
+
+<!-- Pendiente: en Notion la sección seguía desde acá (puede que hubiera contenido en bloques desplegables que no se copió). -->

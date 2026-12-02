@@ -1,0 +1,31 @@
+---
+title: "Sobre mí"
+---
+
+<!-- Foto pendiente: en Notion había una de San Luis, 2024. Guardarla en img/ y descomentar:
+![San Luis, 2024](img/san-luis-2024.jpg){width=70%}
+-->
+
+¡Hola! Mi nombre es Agustín.
+
+Me gusta mucho reflexionar sobre diferentes temas que se me van presentando a lo largo de la vida, y me dieron ganas de empezar a pasar por escrito algunas de estas cosas. En parte para organizarlas, en parte para no olvidarme de las cosas que voy pensando, pero principalmente porque tengo ganas de que estas ideas estén allá afuera, expuestas para quienes les interese leerlas y que, probablemente, tengan algo interesante para aportar. Es difícil encasillar estas ideas en categorías puntuales, pero se podría decir que la gran mayoría de las cosas que me gusta pensar tienen algo que ver con ciencia y filosofía.
+
+En ese aspecto, te invito a que te contactes conmigo si te interesó algo de lo que publiqué y tenés ganas de conversar, discutir alguna de las ideas o incluso empezar algún proyecto juntos.
+
+<!-- Contacto pendiente: agregar mail o redes. -->
+
+## De la medicina a la física
+
+Al salir del colegio, estudié Medicina en la UBA durante cuatro años y medio. Luego de terminar el ciclo Biomédico y arrancar el Clínico, me di cuenta de que no tenía interés en hacer medicina clínica, así que decidí cambiarme de carrera y empezar a estudiar Física, también en la UBA.
+
+Me recibí de Licenciado en Ciencias Físicas en noviembre de 2026, y ahora estoy postulando a doctorados en matemática.
+
+## Mi tesis de licenciatura
+
+Mi tesis se llamó *Entrelazamiento y teoría modular de Tomita–Takesaki*, y la dirigió David Blanco.
+
+<!-- Pendiente: contar en dos o tres párrafos de qué trata, para alguien que no es físico. -->
+
+## Fuera de la física
+
+Más allá de la física y la matemática, una de las cosas que más disfruto hacer es ejercicio físico, en prácticamente cualquiera de sus formas. En este momento, este disfrute toma su forma saliendo a correr y entrenando calistenia. Escribí un poco sobre eso en [Extender tus propios horizontes](reflexiones/extender-tus-propios-horizontes.qmd).

@@ -1,0 +1,30 @@
+---
+title: "El meme de la bandera de Japón"
+date: 2026-11-29
+description: "Un meme matemático sobre normas $L^p$ que me hizo pensar un rato."
+draft: true
+---
+
+Hace poco me encontré en Instagram con un meme matemático que me pareció espectacular. Al comienzo no lo entendí completamente: sabía por dónde podía venir la idea, pero para terminar de cerrarla tuve que ponerme a pensar un poco. En ese sentido fue divertido, porque fue básicamente como resolver un problema.
+
+El meme era el siguiente:
+
+<!-- Pendiente: insertar imagen del meme en img/ -->
+
+Jaja, lo volví a leer y es espectacular. Te cuento de qué trata.
+
+En matemática, una norma es una función que te permite medir distancias en tu espacio, y se define de la siguiente manera:
+
+<!-- Pendiente: definición de norma. -->
+
+Veamos un ejemplo concreto y bastante intuitivo.
+
+<!-- Pendiente: ejemplo (norma euclídea). -->
+
+Ahora, lo que tiene de increíble la matemática es que vos podés definir el objeto que quieras. El ejemplo que vimos recién no es la única función que cumple con las propiedades de una norma. Podemos, por ejemplo, definir…
+
+Existe una familia de normas, llamadas normas $L^p$. Estas se definen de la siguiente manera.
+
+<!-- Pendiente: definición de las normas L^p. -->
+
+Ya tenemos todo para entender nuestro meme, pero para hacerlo vas a tener que seguirme un toque más.

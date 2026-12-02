@@ -1,0 +1,22 @@
+---
+title: "Notas al margen"
+listing:
+  contents:
+    - reflexiones
+    - curiosidades
+  exclude:
+    filename: "index.qmd"
+  sort: "date desc"
+  type: default
+  max-items: 6
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  feed: true
+---
+
+¡Bienvenido/a! La idea de esta página es compartir ideas, reflexiones y notas de distintos temas que me parecen interesantes, y que fueron transformando mi forma de pensar a lo largo del tiempo.
+
+Si querés saber quién escribe, pasá por [Sobre mí](sobre-mi.qmd). También dejo algunas [recomendaciones](recomendaciones.qmd) de libros y podcasts.
+
+## Lo último

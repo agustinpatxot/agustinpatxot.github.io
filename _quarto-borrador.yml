@@ -1,0 +1,4 @@
+# Perfil para la vista previa local: muestra los borradores.
+# Uso: quarto preview --profile borrador
+website:
+  draft-mode: visible

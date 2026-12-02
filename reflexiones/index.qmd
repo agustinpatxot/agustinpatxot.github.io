@@ -1,0 +1,12 @@
+---
+title: "Reflexiones"
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: default
+  categories: false
+  sort-ui: false
+  filter-ui: false
+---
+
+Ideas que me fueron cambiando la forma de pensar.

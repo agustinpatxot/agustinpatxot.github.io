@@ -1,0 +1,60 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap');
+
+$font-family-base: "Source Serif 4", Georgia, serif;
+$headings-font-family: "Inter", system-ui, sans-serif;
+$font-size-root: 18px;
+$line-height-base: 1.65;
+
+$body-bg: #fbfaf7;
+$body-color: #24221e;
+$link-color: #9a4a1c;
+$navbar-bg: #fbfaf7;
+$navbar-fg: #24221e;
+$navbar-hl: #9a4a1c;
+$footer-bg: #fbfaf7;
+
+/*-- scss:rules --*/
+.navbar {
+  font-family: $headings-font-family;
+  border-bottom: 1px solid #e8e4dc;
+}
+
+.navbar-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+h1.title {
+  font-size: 2.2rem;
+}
+
+.listing-date, .listing-reading-time, .quarto-title-meta {
+  font-family: $headings-font-family;
+  font-size: 0.85rem;
+  color: #7a756b;
+}
+
+.quarto-post .listing-title {
+  font-family: $headings-font-family;
+  font-weight: 600;
+}
+
+.nav-footer {
+  font-family: $headings-font-family;
+  font-size: 0.85rem;
+  color: #7a756b;
+}
+
+.recomendacion {
+  margin-bottom: 1.4rem;
+}
+
+.recomendacion .autor {
+  color: #7a756b;
+}

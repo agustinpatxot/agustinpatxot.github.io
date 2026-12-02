@@ -1,0 +1,18 @@
+---
+title: "El mundo inteligible"
+date: 2026-11-30
+description: "Que el universo funcione de una manera ya es sorprendente. Que podamos entenderla, más."
+draft: true
+---
+
+La realidad es una sola. El universo funciona de alguna manera, y esta manera es única. Si bien a uno se le podrían ocurrir múltiples formas en las que se puede dar lugar a un determinado evento o suceso, momento a momento, sólo una de ellas sucede efectivamente. Uno puede imaginarse colocando cada uno de estos momentos como rodajas a tiempo fijo que, pegadas una luego de la otra, dan lugar a la historia del universo tal como sucedió. Dan lugar a la realidad. El resto de las posibilidades, si bien son alcanzables a través de la imaginación, no se corresponden con aquello que sucedió. Ahora, esto que sucedió tiene una explicación. Fue un mecanismo el que dio lugar a que ese hecho sucediera. Más aún, existe un conjunto de explicaciones que describen, de manera acertada, cómo evolucionó el universo para dar lugar a los hechos que sucedieron. Existen mecanismos mediante los cuales evoluciona el universo. Esto por sí solo es sorprendente. Lo que es aún más sorprendente, e incluso fascinante, es que estos mecanismos pueden ser comprendidos.
+
+El mundo es inteligible. En particular, puede ser comprendido por nosotros, los seres humanos. No sabemos cómo ni por qué somos capaces de dilucidar estos mecanismos, pero lo podemos hacer. A priori, esto no es obvio. No es un requisito fundamental del universo que nosotros, una minúscula parte de sus habitantes, seamos capaces de comprenderlo. Este es, para mí, un concepto muy poderoso. Es un concepto que, una vez reconocido, te modifica completamente la manera de pensar.
+
+Fue durante el primer ciclo de la carrera de Medicina, el ciclo biomédico, que me encontré con esta idea por primera vez. Durante esta primera parte de la carrera se estudian los mecanismos biológicos, bioquímicos y fisiológicos que subyacen al funcionamiento del cuerpo humano, tanto en estado de salud como de enfermedad. Se pueden identificar, a grandes rasgos, tres niveles o capas en los cuales se estudian estos mecanismos:
+
+- a nivel de sistemas de órganos (fisiología)
+- a nivel celular
+- <!-- pendiente: tercer nivel (¿molecular / bioquímico?) -->
+
+<!-- Pendiente: seguir desde acá. -->

@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "**/*.qmd"
+
+website:
+  title: "Notas al margen"
+  description: "Ideas, reflexiones y recomendaciones de Agustín Patxot."
+  site-url: "https://agustinpatxot.github.io"
+  # Los borradores (draft: true) no se publican. Para verlos: quarto preview --profile borrador
+  draft-mode: gone
+  navbar:
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: sobre-mi.qmd
+        text: Sobre mí
+      - href: reflexiones/index.qmd
+        text: Reflexiones
+      - href: curiosidades/index.qmd
+        text: Curiosidades
+      - href: recomendaciones.qmd
+        text: Recomendaciones
+  page-footer:
+    center: "Agustín Patxot · Hecho con [Quarto](https://quarto.org)"
+
+lang: es
+
+format:
+  html:
+    theme: [litera, estilo.scss]
+    html-math-method: katex
+    smooth-scroll: true
+    toc: false
+
+execute:
+  freeze: auto

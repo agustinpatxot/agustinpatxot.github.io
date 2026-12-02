@@ -1,0 +1,23 @@
+---
+title: "Recomendaciones"
+---
+
+## Lecturas
+
+::: {.recomendacion}
+**The Rise of Scientific Philosophy** · [Hans Reichenbach]{.autor}
+
+<!-- Pendiente: por qué lo recomiendo. -->
+:::
+
+## Podcasts
+
+Una recopilación de podcasts que considero recomendables.
+
+- **Mindscape**, de Sean Carroll (uno de mis pensadores contemporáneos favoritos).
+- **Within Reason**, de Alex O'Connor.
+- **Lex Fridman Podcast**, de Lex Fridman.
+- **The Rest is Science**, de Hannah Fry y Michael Stevens (también conocido como Vsauce).
+- **Aprender de Grandes**, de Gerry Garbulsky (fundador de TEDxRíodelaPlata).
+- **Robinson's Podcast**, de Robinson Erhardt.
+- **¿Ahora qué?**, de Valentina Catella.

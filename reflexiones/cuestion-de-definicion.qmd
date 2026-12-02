@@ -1,0 +1,12 @@
+---
+title: "Cuestión de definición"
+date: 2026-11-29
+description: "Lo que la matemática le puede enseñar a una discusión cotidiana."
+draft: true
+---
+
+¿Cuántas veces nos encontramos discutiendo con otras personas y, luego de un buen rato de discusión agitada, nos damos cuenta de que no estábamos hablando de lo mismo?
+
+Me parece un poco cómico cómo un concepto que es fundamental en el mundo de la matemática, el de la definición, sea tan aplicable a lo que parece ser un área tan lejana como la de la discusión en la vida cotidiana.
+
+<!-- Nota del borrador: comentar sobre cuando decimos «¿de qué me va a servir esto?», y nunca se te hubiera ocurrido que te enseñe esto. -->

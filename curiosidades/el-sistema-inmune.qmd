@@ -1,0 +1,24 @@
+---
+title: "El sistema inmune no necesita conocerte para reconocerte"
+date: 2026-11-28
+description: "Cómo reconoce tu cuerpo un virus que nunca existió."
+draft: true
+---
+
+## El problema imposible
+
+Supongamos que un virus fue diseñado en un laboratorio hace 3 años. Nunca existió en la naturaleza, ni fue visto por un ser humano jamás. No está en ningún libro de medicina, ni de biología. Sin embargo, si ese virus entra a tu cuerpo hoy, tu sistema inmune va a producir proteínas capaces de reconocerlo y destruirlo.
+
+¿Cómo es esto posible? Si nunca lo vio, nunca lo aprendió.
+
+¿Cómo se explica un primer encuentro con un patógeno? ¿Cómo reconoce algo que nunca vio?
+
+## Una analogía
+
+Imaginate que tenés que diseñar una cerradura que abra cualquier llave que alguien pueda construir. Llaves que todavía no existen, con formas que nadie inventó aún. Parece imposible, pero existe una solución. En lugar de una cerradura, fabricás miles de millones de cerraduras distintas, con formas completamente aleatorias. Estadísticamente, cualquier llave nueva que aparezca va a encajar en alguna de ellas. Sin embargo, acá aparece un problema inmediato: los recursos son finitos.
+
+La idea es desarrollar la mayor cantidad de cerraduras posibles, utilizando una cantidad finita de recursos. Esto es lo que hace el sistema inmune, y ahora veremos cómo.
+
+## Los detectores aleatorios
+
+<!-- Pendiente: seguir desde acá. -->
